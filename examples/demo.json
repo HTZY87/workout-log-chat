@@ -1,5 +1,8 @@
 [
   {"op":"init"},
+  {"op":"profile","patch":{"goals":["strength","hypertrophy"],"experience":"intermediate",
+   "environment":"gym","focus":["bench_press"],"reply":"standard",
+   "defaults":{"bench_press":"free/total"},"targets":{"bench_press/free/total":50}}},
   {"op":"start"},
   {"op":"add","day":"2026-04-03","session":"20260403-01","seq":1,
    "report":{"exercise_id":"bench_press","equipment":"free","basis":"total",
@@ -8,5 +11,9 @@
    "report":{"exercise_id":"bench_press","equipment":"free","basis":"total",
    "sets":[{"kg":45,"reps":8,"assisted":false,"rir":null},{"kg":45,"reps":7,"assisted":false,"rir":null}]}},
   {"op":"finish","day":"2026-04-03","session":"20260403-01","seq":2},
+  {"op":"add","day":"2026-04-10","session":"20260410-01","seq":1,
+   "report":{"exercise_id":"bench_press","sets":[{"kg":47.5,"reps":5,"assisted":false,"rir":null}]}},
+  {"op":"finish","day":"2026-04-10","session":"20260410-01","seq":1},
+  {"op":"dashboard"},
   {"op":"start"}
 ]

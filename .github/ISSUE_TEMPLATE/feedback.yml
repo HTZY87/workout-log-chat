@@ -15,6 +15,9 @@ body:
         - 入力・訂正 / Logging and corrections
         - 返答の長さ / Reply length
         - 比較・集計 / Analysis
+        - 設定の引き継ぎ / Preferences
+        - ダッシュボード / Dashboard
+        - 保存方式・通信回数・復旧 / Storage and recovery
         - その他 / Other
     validations:
       required: true
