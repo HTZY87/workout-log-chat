@@ -1,0 +1,15 @@
+# 公開する配布ファイルだけを追跡する。追加する前に内容を確認すること。
+*
+!/.gitignore
+!/README.md
+!/START_HERE.md
+!/DESIGN.md
+!/TEST_CASES.md
+!/support.py
+!/prompts/
+!/prompts/start.txt
+!/tests/
+!/tests/test_support.py
+!/.github/
+!/.github/ISSUE_TEMPLATE/
+!/.github/ISSUE_TEMPLATE/feedback.yml
