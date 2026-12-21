@@ -1,0 +1,12 @@
+[
+  {"op":"init"},
+  {"op":"start"},
+  {"op":"add","day":"2026-04-03","session":"20260403-01","seq":1,
+   "report":{"exercise_id":"bench_press","equipment":"free","basis":"total",
+   "sets":[{"kg":45,"reps":8,"assisted":false,"rir":null},{"kg":45,"reps":8,"assisted":false,"rir":null}]}},
+  {"op":"correct","day":"2026-04-03","session":"20260403-01","seq":2,"target":1,
+   "report":{"exercise_id":"bench_press","equipment":"free","basis":"total",
+   "sets":[{"kg":45,"reps":8,"assisted":false,"rir":null},{"kg":45,"reps":7,"assisted":false,"rir":null}]}},
+  {"op":"finish","day":"2026-04-03","session":"20260403-01","seq":2},
+  {"op":"start"}
+]
