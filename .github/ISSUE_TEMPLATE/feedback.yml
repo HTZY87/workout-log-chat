@@ -1,0 +1,39 @@
+name: "使ってみた感想・改善案 / Feedback"
+description: "架空の例で、迷った点や使いにくかったところを教えてください。"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **この投稿は公開されます。** 個人の記録や健康情報、施設名、会話のスクリーンショット、認証情報は載せないでください。動作例には架空の数値を使ってください。
+        This issue is public. Use fictional examples only. Do not share personal data, screenshots or credentials.
+  - type: dropdown
+    id: topic
+    attributes:
+      label: "どの場面ですか？ / Topic"
+      options:
+        - 初期設定 / Setup
+        - 入力・訂正 / Logging and corrections
+        - 返答の長さ / Reply length
+        - 比較・集計 / Analysis
+        - その他 / Other
+    validations:
+      required: true
+  - type: textarea
+    id: observation
+    attributes:
+      label: "どこが使いやすかった、または使いにくかったですか？ / What worked or got in the way?"
+      placeholder: "例：同じセットを2回入力したとき、再送として扱われた。"
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: "どう変わると便利ですか？ / What would you change?"
+      placeholder: "例：返信にその日の累計セット数があると確認しやすい。"
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: "公開前の確認 / Privacy"
+      options:
+        - label: "個人情報・実際の履歴・秘密情報を含めていません。 / No personal data, real logs or secrets."
+          required: true
